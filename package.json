@@ -1,0 +1,12 @@
+{
+  "name": "mangobiche",
+  "version": "1.0.0",
+  "main": "main.ts",
+  "scripts": {
+    "start": "node --experimental-strip-types main.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
